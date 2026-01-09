@@ -1,16 +1,17 @@
-## Hi there 👋
+## Saudações, eu sou o M0rckks
 
-<!--
-**M0rckks/M0rckks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🇧🇷 moro no brasil, 16yo
+- 🕶 pronomes: ele/dele
+- 🖥 estudo programação/cybersecurity, filosofia e história. meu objetivo principal é cybersecurity
+- 🏫 tô no ensino médio, meu sonho é não ter que trabalhar em supermercado ;p
+- 🌍 pretendo ir em eventos, ir em palestras etc, mas por enquanto eu vou fazer somente o que tá no meu alcance que é estudar
+- 🖨 contate-me no email: enzomartins253@gmail.com
+- 🏒 fatos enfadonhos: minha cor favorita é verde e eu gosto de hockey
 
-Here are some ideas to get you started:
+  ##
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  
+<img align="center" alt="M0rckks-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"><img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg"></div><img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"><img align="center" alt="M0rckks-C++" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
+          
+          
+          
